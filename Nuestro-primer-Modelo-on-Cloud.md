@@ -15,9 +15,12 @@ Con base en una lista de clientes, podamos establecer si van a o no a comprar un
 * Ingrese un nombre para su experimento: Forecast compra cliente.
 * Arrastre el módulo Importar datos (import data) 
 * Especifique los detalles de conexión en el panel Propiedades.
+
+![](https://github.com/julian-masdatascience/ML/blob/master/Talleres/2020-06-22_11-02-40.jpg)
+
+
 * Especifique la consulta de la base de datos para leer los datos de interés.
-SELECT *
-FROM [dbo].[clientes_objetivo]
+SELECT * FROM [dbo].[clientes_objetivo]
 
 * Ejecute el experimento haciendo clic en Ejecutar (run) debajo del experimento.
 
@@ -62,6 +65,9 @@ No todos los algoritmos se comportan de la misma manera, y nos generan los mismo
 * Haga clic en el modulo Evaluar modelo (Evaluate Model), y como entrada tendran las salidas de ambos Score Model. puerto de salida en la parte inferior del módulo Evaluar modelo y haga clic en Evauación de resultados (Evaluation REsults) y Visualizar (Visualize).
 
 1. Las métricas proporcionadas son la curva ROC, el diagrama de recuperación de precisión y la curva de elevación. Al observar estas métricas, podemos ver que el primer modelo funcionó mejor que el segundo. Para ver lo que predijo el primer modelo, haga clic en el puerto de salida del Modelo de puntuación y haga clic en Visualizar.
+
+![](https://github.com/julian-masdatascience/ML/blob/master/Talleres/2020-06-22_11-59-47.jpg)
+
 
 1. Verá dos columnas más agregadas a su conjunto de datos de prueba.
 Probabilidades puntuadas: la probabilidad de que un cliente sea un comprador de bicicletas.
