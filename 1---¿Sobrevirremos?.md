@@ -1,4 +1,4 @@
-# Y... ¿Sobreviviremos?
+#Y... ¿Sobreviviremos?
 
 
 Es un poco trágico comenzar con esa frase, sin embargo el objetivo que vamos a tener ahora es predecir si alguno de nosotros podría haber sobrevivido en el titanic,  ¿Cómo lo ven? 
@@ -121,11 +121,12 @@ Presione DEPLOY WEB SERVICE
 En este momento ya podrá generar , usando TEST
 
 
-Sin embarog aparecen muchos valores que no necesitamos , comenzando por el indicador de survived, por ello nos devolvemos atrás en nuestro navegador y  cambiamos el modelo de la siguiente forma , desconectamos la entrada del WebService y la conectamos al Score Model, luego en el paso de Select Columns in Datasets quitamos Survived para que ya no se tenga en cuenta como entrada, sino que la calcule el modelo. 
+Sin embargo aparecen muchos valores que no necesitamos , comenzando por el indicador de survived, por ello nos devolvemos atrás en nuestro navegador y  cambiamos el modelo de la siguiente forma , desconectamos la entrada del WebService y la conectamos al Score Model, luego en el paso de Select Columns in Datasets quitamos Survived para que ya no se tenga en cuenta como entrada, sino que la calcule el modelo. 
+![WebService - Ajustado](https://github.com/julian-masdatascience/ML/blob/master/images/1_5_WebService.jpg)
 
 Volvemos a presionar Deploy web Service , nos aparece una alerta de que vamos a escribir el servicio web anteriormente publicado, y le damos Yes (si). 
 
-Ahora nuevamente TEST, seleccionen PCLASS 1 , SEX Female, AGE 38 y su resultado es 'Taller 1-Titanica Predictivo [Predictive Exp.]' test returned ["1","female","38","1","1"]... , siendo los últimos dos valores el resultado de la clasificación, el primero es la marca si sobrevive o no y el segundo es la probabilidad de supevivencia; para el caso descrito sobrevivio. Sin embargo si repetimos exactamente el mismo experimento pero con genero Hombre el resultado no será favorable, solo con una probabilidad del 12.5% , se considera como no sobreviviente . 'Taller 1-Titanica Predictivo [Predictive Exp.]' test returned ["1","male","38","0","0.125"]...
+Ahora nuevamente TEST, seleccionen PCLASS 1 , SEX Female, AGE 38 y su resultado es **'Taller 1-Titanica Predictivo [Predictive Exp.]' test returned ["1","female","38","1","1"]**. , siendo los últimos dos valores el resultado de la clasificación, el primero es la marca si sobrevive o no y el segundo es la probabilidad de supevivencia; para el caso descrito sobrevivio. Sin embargo si repetimos exactamente el mismo experimento pero con genero Hombre el resultado no será favorable, solo con una probabilidad del 12.5% , se considera como no sobreviviente . 'Taller 1-Titanica Predictivo [Predictive Exp.]' test returned **["1","male","38","0","0.125"]**
 
 
 ### Bonus track  
