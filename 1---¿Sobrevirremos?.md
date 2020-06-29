@@ -40,7 +40,7 @@ Léanlo, analícenlo, tómense unos minutos para ellos.
 ![Dataset](https://github.com/julian-masdatascience/ML/blob/master/images/1_1_upload.gif )
 •	Cargan el archivo
 •	Crear Experimento : Seleccione + New, Blank Experiment
-[Experimento](https://github.com/julian-masdatascience/ML/blob/master/images/1_2_experiment.gif?raw=true)
+[Experimento](https://github.com/julian-masdatascience/ML/blob/master/images/1_2_experiment.gif)
 •	Cambiar nombre a Experimento : En la parte superior describe Experiment created … , cambiar por el nombre que le desee colocar como ML-Taller_1-SuNombre
 
 
