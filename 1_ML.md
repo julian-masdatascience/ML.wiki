@@ -1,4 +1,4 @@
-#Y... ¿Sobreviviremos?
+# Y... ¿Sobreviviremos?
 
 ![](https://s3.amazonaws.com/iteraprocess.com/DISENO/D2/2019/Chile/Itera/6_Junio/Machine%20Learning/ezgif.com-crop.gif)
 Es un poco trágico comenzar con esa frase, sin embargo el objetivo que vamos a tener ahora es predecir si alguno de nosotros podría haber sobrevivido en el titanic,  ¿Cómo lo ven? 
