@@ -102,7 +102,7 @@ En cada uno de los componentes anteriores se puede observar los resultados obten
 
 ## Estamos listos! Nuestro Primero modelo de Machine Learning!
 
- 
+ ![Modelo](https://github.com/julian-masdatascience/ML/blob/master/images/1_3_Modelo.jpg)
 ***
 
 
