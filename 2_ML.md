@@ -1,4 +1,4 @@
-# Regresion
+# Regresion - Y ¿ si predecimos un Valor ?
 
 Ahora estaremos estimando cuanto es el valor de un auto con base en la información histórica que tengamos de una base de datos.  Esto cambia radicalmente nuestro enfoque anterior, en donde básicamente estábamos clasificando si se sobreviviesen o no al naufragio del Titanic, ahora nos enfocaremos a generar un forecast de un valor numérico con base en los parámetros que vamos a entrenar a nuestro modelo de aprendizaje supervisado. 
 
@@ -13,8 +13,6 @@ En este ejercicio realizará una regresión en el conjunto de datos de automóvi
 ![](https://github.com/julian-masdatascience/ML/blob/master/images/2_1_normalize.jpg)
 * Agregue el módulo de  Clean Missing Data con afectación a todas las características . Defina como Cleaning mode la opción remove entire row
 *  Agregue un módulo de Split Data y asegure una distribución del 70% para entrenamiento
-* Importe a su experimento de los conjutos de datos de ejemplo el de **Automobile price data (Raw)**
-* Usar el módulo de  Normalize Data  con afectación a todas las características numéricas exceptuando a la caracteristica objetivo de Price
 ## Paso 2: entrena al modelo
 * Agregue un módulo Modelo de Train Model al experimento y conecte la salida izquierda del Módulo de Split data a la entrada derecha del Modelo de Train. En el panel Propiedades del módulo Modelo de tren, use el selector de columnas para seleccionar la columna inprice. Esto establece la columna que estaremos entrenando al modelo para que realice la predicción.
 * Agregue un módulo de Linear Regression al experimento y conecte la entrada izquierda de Train Model. Esto especifica que el modelo de regresión se entrenará utilizando el algoritmo de regresión lineal. Los hiperparámetros a usar son: 
@@ -29,13 +27,13 @@ En este ejercicio realizará una regresión en el conjunto de datos de automóvi
 * Ejecute el modelo 
 ***
 En este momento el modelo debe asemejarse a este:
-https://github.com/julian-masdatascience/ML/blob/master/images/2_2_model.jpg
+![](https://github.com/julian-masdatascience/ML/blob/master/images/2_2_model.jpg)
 ***
 ## Paso 4: interpreta los resultados
 
 * Cuando finalice el experimento, visualice la salida del módulo Score Model  y seleccione
 la columna Scored Labels. Luego, en el menú desplegable compare to, seleccione lnprice y verifique que El gráfico de diagrama de dispersión resultante se parece a este:
-https://github.com/julian-masdatascience/ML/blob/master/images/2_3_dispersion.jpg?raw=true
+![](https://github.com/julian-masdatascience/ML/blob/master/images/2_3_dispersion.jpg) 
 
 Tenga en cuenta que los valores de la etiqueta de puntaje y el precio, en su mayoría caen en una recta imaginaria línea diagonal con poca dispersión, lo que indica que el modelo se ajusta razonablemente bien.
 *  Visualice la salida del módulo Evaluate Model   y observe las métricas para el modelo 
