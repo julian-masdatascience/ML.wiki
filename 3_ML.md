@@ -1,5 +1,7 @@
 # Agrupación - Y ¿ ahora quien podrá ayudarnos?
 
+![](https://blog.bismart.com/hs-fs/hubfs/Imported_Blog_Media/ClassificationAndClustering/Clustering&clasification-Animales.gif?width=800&name=Clustering&clasification-Animales.gif)
+
 Uno de los temas más álgidos en las áreas de negocio, más allá de la famosas predicciones de cifras son la necesidad de poder entender la relación que existe entre la información que se maneja. Muchas veces la necesidad de agrupar nuestros clientes, productos, servicios o prioridades se nos vuelve tan complejo y tan estático que olvidamos que muchas veces en esa agrupaciones puede residir la clave de poder mejorar mi negocio y/o sobrevivir a mi entorno. 
 Es en este caso, donde la falta de ideas y de entendimiento de los datos viene como salvador los algoritmos de aprendizaje no-supervisado, los cuales al no tener una hipótesis definida permiten realizar agrupaciones entre los datos con el fin de crear grupos/segmentos de información que me permitirán “minar” mi información y generar los insights que antes no tenia a mi mano. 
 
