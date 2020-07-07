@@ -45,6 +45,7 @@ Tenga en cuenta que los valores de la etiqueta de puntaje y el precio, en su may
 •	Coefficient of Determination
 Más Adelante veremos en clase como se interpretan.
 
+* Responda [Esta encuesta](https://forms.gle/XsyR5cHTEvFt8HfK9) para validar sus resultados. 
 ***
 # Bonus Track!!
 
