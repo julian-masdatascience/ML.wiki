@@ -108,7 +108,8 @@ El modelo final debe ser semejante a este:
 
 * Cuando finalice el experimento revise los valores generados por el modulo de Evaluate Model. ¿como los vio?
 * Seleccine el modulo Covert to CSV y en vez de visualizarlo descarguelo (download). Una vez lo haga verifique la diferencias entre la columna income vs Assignments, la cual define el grupo en el cual clasifico el algoritmo de K-means. 
-* A partir de esto genere usted mismo una matriz de confusión identificando los TP, TN, FP, FN
+* A partir de esto genere usted mismo una matriz de confusión identificando los TP, TN, FP, FN 
+* Una vez conteste las anteriores preguntas acceda y [Responda aquí.](https://forms.gle/mbd8e46ATjmt76q96)
 
 
 ***
