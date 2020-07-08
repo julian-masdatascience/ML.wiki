@@ -51,16 +51,25 @@ Classification**
 ***
 *  Agregue un módulo  Select Columns in Dataset  al experimento y conecte la salida del conjunto de datos a su entrada.En el panel Propiedades, inicie el selector de columnas. Luego use el selector de columnas para excluir las siguientes columnas:
 •  workclass  
- •  education 
+
+•  education 
+
 •  occupation 
+
 •  capital-gain 
+
 •  capital-loss 
+
 •  native-country 
 
 * Agregue un módulo  Normalize Data al experimento y conecte la salida del módulo Seleccionar columnas en el conjunto de datos a su entrada. Establezca las propiedades del módulo Normalizar datos de la siguiente manera:
+
 •  Transformation method: MinMax 
+
 •  Use 0 for constant columns: Unselected 
+
 •  Columns to transform: All numeric columns 
+
 **Agregue una excepción para que la columna income no sea afectada por este modulo.**
 ¿Dudas del por que esto?, pregúntenme 
 * Agregue un módulo Edit Metadata al experimento y conecte la salida del conjunto de datos del módulo Normalizar datos a su entrada. Establezca las propiedades del módulo Editar metadatos de la siguiente manera:
