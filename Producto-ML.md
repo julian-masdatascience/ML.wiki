@@ -2,7 +2,7 @@
 ![](https://madridpress.com/upload/images/04_2020/3666_tecnologia_empresas_2_0.jpg)
 ## Objetivo
 
-Construir un dashboard que demuestre tres puntos clave que se requieren en el negocio:
+Construir un dashboard que demuestre cuatro puntos clave que se requieren en el negocio:
 
 1.	Explicación automática de desviaciones mes a mes de la información
 2.	Explicación de valores claves que afectaron ese resultado
